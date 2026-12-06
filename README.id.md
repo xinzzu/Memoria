@@ -470,9 +470,11 @@ Sudah mencoba Memoria? Ceritakan bagian yang membingungkan di [#132](https://git
 Tempat yang enak untuk mulai, tidak perlu paham kodenya:
 
 - [#130](https://github.com/xinzzu/Memoria/issues/130): jalankan AppImage di Ubuntu 24.04, Fedora atau distro lain, lalu laporkan (tanpa kode).
-- [#128](https://github.com/xinzzu/Memoria/issues/128): frasa obrolan agen untuk bahasamu, cukup satu file JSON. Sudah 11 bahasa dari kontributor.
-- [#129](https://github.com/xinzzu/Memoria/issues/129): terjemahkan dashboard ke bahasamu.
 - [#131](https://github.com/xinzzu/Memoria/issues/131): paketkan Memoria untuk Homebrew atau winget.
+- [#114](https://github.com/xinzzu/Memoria/issues/114): bagikan contoh sesi Codex CLI asli (sudah dianonimkan).
+- [#129](https://github.com/xinzzu/Memoria/issues/129): terjemahkan dashboard ke bahasamu (sejauh ini Inggris, Indonesia dan Vietnam).
+
+Penyaring obrolan agen sudah mendukung 12 bahasa; PR untuk bahasa yang belum ada tetap diterima (lihat CONTRIBUTING).
 
 Langkah, pengecekan dan checklist PR ada di [CONTRIBUTING.md](CONTRIBUTING.md) (bahasa Inggris).
 
