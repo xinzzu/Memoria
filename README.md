@@ -507,9 +507,11 @@ Tried Memoria? Tell us what confused you in [#132](https://github.com/xinzzu/Mem
 Good places to start, no deep knowledge of the code needed:
 
 - [#130](https://github.com/xinzzu/Memoria/issues/130): run the AppImage on Ubuntu 24.04, Fedora or another distro and report (no code).
-- [#128](https://github.com/xinzzu/Memoria/issues/128): agent-chatter phrases for your language, one JSON file. 11 languages so far, from contributors.
-- [#129](https://github.com/xinzzu/Memoria/issues/129): translate the dashboard into your language.
 - [#131](https://github.com/xinzzu/Memoria/issues/131): package Memoria for Homebrew or winget.
+- [#114](https://github.com/xinzzu/Memoria/issues/114): share real Codex CLI session fixtures (anonymised).
+- [#129](https://github.com/xinzzu/Memoria/issues/129): translate the dashboard into your language (English, Indonesian and Vietnamese so far).
+
+Agent-chatter filtering already covers 12 languages; a PR for a missing one is still welcome (see CONTRIBUTING).
 
 Steps, checks and the PR checklist are in [CONTRIBUTING.md](CONTRIBUTING.md).
 

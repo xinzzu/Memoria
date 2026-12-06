@@ -495,9 +495,11 @@ Memoria आज़माया? [#132](https://github.com/xinzzu/Memoria/issues/1
 शुरुआत के लिए अच्छी जगहें, कोड की गहरी जानकारी ज़रूरी नहीं:
 
 - [#130](https://github.com/xinzzu/Memoria/issues/130): Ubuntu 24.04, Fedora या किसी दूसरे distro पर AppImage चलाइए और रिपोर्ट कीजिए (कोड नहीं)।
-- [#128](https://github.com/xinzzu/Memoria/issues/128): अपनी भाषा के agent-chatter वाक्यांश, बस एक JSON फ़ाइल। अब तक योगदानकर्ताओं से 11 भाषाएँ।
-- [#129](https://github.com/xinzzu/Memoria/issues/129): डैशबोर्ड का अपनी भाषा में अनुवाद।
 - [#131](https://github.com/xinzzu/Memoria/issues/131): Homebrew या winget के लिए Memoria पैकेज करना।
+- [#114](https://github.com/xinzzu/Memoria/issues/114): असली Codex CLI सेशन के उदाहरण साझा करना (गुमनाम करके)।
+- [#129](https://github.com/xinzzu/Memoria/issues/129): डैशबोर्ड का अपनी भाषा में अनुवाद (अब तक अंग्रेज़ी, इंडोनेशियाई और वियतनामी)।
+
+Agent-chatter फ़िल्टर पहले से 12 भाषाओं में है; किसी छूटी भाषा का PR अब भी स्वागत है (CONTRIBUTING देखें)।
 
 कदम, जाँच और PR चेकलिस्ट [CONTRIBUTING.md](CONTRIBUTING.md) में हैं (अंग्रेज़ी में)।
 
